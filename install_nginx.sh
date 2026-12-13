@@ -1,5 +1,5 @@
 #!/bin/bash
-
+#this is the script to install and enable nginx
 sudo apt-get update -y
 sudo apt install nginx -y
 
