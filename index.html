@@ -1,0 +1,87 @@
+# Code for creating webpage
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AWS Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            text-align: center;
+        }
+
+        header {
+            background: #232f3e;
+            color: white;
+            padding: 25px;
+        }
+
+        .container {
+            margin: 80px auto;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #ff9900;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #444;
+        }
+
+        button {
+            background: #ff9900;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e68a00;
+        }
+
+        footer {
+            background: #232f3e;
+            color: white;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My AWS Website</h2>
+    </header>
+
+    <div class="container">
+        <h1>Welcome to My Website!</h1>
+
+        <p>This webpage is hosted on an AWS EC2 Linux server.</p>
+
+        <p>Successfully deployed using HTML and Nginx.</p>
+
+        <button onclick="alert('Welcome to AWS!')">
+            Click Me
+        </button>
+    </div>
+
+    <footer>
+        <p style="color:white;">© 2026 My AWS Website | Powered by AWS</p>
+    </footer>
+
+</body>
+</html>
+
